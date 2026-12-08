@@ -6,12 +6,12 @@
 ARG PHP_VERSION=8.5
 ARG MARIADB_VERSION=11.8
 
-FROM mariadb:11.8@sha256:e1d5495f445654134f226f55a41ce0da227116f6f27f283101f405c794d841fc AS mariadb-11.8
+FROM mariadb:11.8@sha256:f9c8e1499321d4fef75cd16828bfa6e64a108710ab50c27a27e27812f22afc24 AS mariadb-11.8
 FROM mariadb:10.6@sha256:75079c0fb96894284d00d035bc4bef94234814f6f6c28b79877bc69d3285d760 AS mariadb-10.6
 FROM mariadb-${MARIADB_VERSION} AS db
 
 # Web interface showing all mails sent by the app; its sendmail mode is the mail() transport of the app container
-FROM axllent/mailpit:v1.34@sha256:23a2ef85bc50853ab3093645d1d64679afd8887e89da5e48a88940c172591a4e AS mail
+FROM axllent/mailpit:v1.34@sha256:1c0beb8db617aa61841cfcbb166529a6c246f606059038e3b0bf08d609fbfb3d AS mail
 
 FROM php:8.5-apache@sha256:256c25149bca6639f538ece3c5dda90684409227dec546b87ca174950569b8f1 AS php-8.5
 FROM php:8.3-apache@sha256:28e8ffe3a7265b554113c252d42f1367edcc7f2d4d925f87c31b8529e1e58fcd AS php-8.3
