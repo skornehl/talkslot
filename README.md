@@ -1,5 +1,7 @@
 # TalkSlot
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-yellow?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/skornehl)
+
 **Parent-teacher conference booking for schools: simple, privacy-friendly, runs on cheap shared hosting.**
 
 Teachers publish time slots, parents book one, without an account, an app or cookies. Built for German
@@ -458,3 +460,7 @@ version as a service for others, you must make its source code available to them
 PHPMailer (`app/vendor/phpmailer`) is licensed under LGPL-2.1. The list of common passwords
 (`app/data/common-passwords.txt`) is derived from [SecLists](https://github.com/danielmiessler/SecLists)
 (MIT License, see the file header).
+
+## Support
+
+If this saves you time, you can [buy me a coffee](https://buymeacoffee.com/skornehl).
