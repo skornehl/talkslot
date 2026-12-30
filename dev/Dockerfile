@@ -13,8 +13,8 @@ FROM mariadb-${MARIADB_VERSION} AS db
 # Web interface showing all mails sent by the app; its sendmail mode is the mail() transport of the app container
 FROM axllent/mailpit:v1.35@sha256:1f1a10999bb1ff72519f4d2693b1e08d878dd90f3beeb6abb5ecf1889f960721 AS mail
 
-FROM php:8.5-apache@sha256:256c25149bca6639f538ece3c5dda90684409227dec546b87ca174950569b8f1 AS php-8.5
-FROM php:8.3-apache@sha256:28e8ffe3a7265b554113c252d42f1367edcc7f2d4d925f87c31b8529e1e58fcd AS php-8.3
+FROM php:8.5-apache@sha256:482f5e761acf3dae9115046094165205ec33f6492de9d0f1fc714a634f2b2d5e AS php-8.5
+FROM php:8.3-apache@sha256:358bdcd2649e07dd0a5f77e0e2790d55665685c313c138e9d3e9cd8183e3ebdc AS php-8.3
 FROM php-${PHP_VERSION} AS app
 # mail(): PHP hands the mail to Mailpit's sendmail replacement (transport "mail", CI job "Minimum platform")
 COPY --from=mail /mailpit /usr/local/bin/mailpit
